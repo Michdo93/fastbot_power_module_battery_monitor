@@ -1,0 +1,9 @@
+battery_monitor:
+  ros__parameters:
+    capacity_ah: 5.0
+
+    # Voltage divider resistors for each channel
+    resistor_values:
+      channel_0: [33.0, 7.5]
+      channel_2: [75.0, 25.1]
+      channel_3: [75.0, 25.1]
